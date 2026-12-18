@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="قیچی">
+  <defs>
+    <radialGradient id="scBg" cx="50%" cy="24%" r="84%">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset=".5" stop-color="#eef3fa"/>
+      <stop offset="1" stop-color="#bfcadc"/>
+    </radialGradient>
+    <linearGradient id="scSteel" gradientUnits="userSpaceOnUse" x1="70" y1="34" x2="176" y2="192">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset=".26" stop-color="#e4ecf6"/>
+      <stop offset=".54" stop-color="#a6b6ca"/>
+      <stop offset=".78" stop-color="#dfe8f2"/>
+      <stop offset="1" stop-color="#8796ac"/>
+    </linearGradient>
+    <linearGradient id="scGrip" gradientUnits="userSpaceOnUse" x1="66" y1="128" x2="184" y2="208">
+      <stop offset="0" stop-color="#ff9d8e"/>
+      <stop offset=".45" stop-color="#f4576a"/>
+      <stop offset="1" stop-color="#c02b47"/>
+    </linearGradient>
+    <radialGradient id="scPin" cx="34%" cy="28%" r="72%">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset=".6" stop-color="#c3cfdd"/>
+      <stop offset="1" stop-color="#74839a"/>
+    </radialGradient>
+    <radialGradient id="scShad" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#2f3d4f" stop-opacity=".4"/>
+      <stop offset="1" stop-color="#2f3d4f" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="scDrop" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="8" stdDeviation="7" flood-color="#22303f" flood-opacity=".38"/>
+    </filter>
+  </defs>
+
+  <circle cx="120" cy="120" r="114" fill="url(#scBg)"/>
+  <circle cx="120" cy="120" r="106" fill="none" stroke="#ffffff" stroke-opacity=".6" stroke-width="2"/>
+  <ellipse cx="120" cy="212" rx="54" ry="10" fill="url(#scShad)"/>
+
+  <g filter="url(#scDrop)">
+    <path d="M92 41 Q93 35 97 39 Q114 78 128 121 L111 127 Q100 84 92 41 Z" fill="url(#scSteel)"/>
+    <path d="M148 41 Q147 35 143 39 Q126 78 112 121 L129 127 Q140 84 148 41 Z" fill="url(#scSteel)"/>
+
+    <path d="M120 126 L146 168" fill="none" stroke="url(#scGrip)" stroke-width="14" stroke-linecap="round"/>
+    <path d="M120 126 L94 168" fill="none" stroke="url(#scGrip)" stroke-width="14" stroke-linecap="round"/>
+    <circle cx="158" cy="181" r="17" fill="none" stroke="url(#scGrip)" stroke-width="13"/>
+    <circle cx="82" cy="181" r="17" fill="none" stroke="url(#scGrip)" stroke-width="13"/>
+  </g>
+
+  <g fill="none" stroke="#ffffff" stroke-linecap="round">
+    <path d="M99 45 Q112 82 122 118" stroke-width="2.6" stroke-opacity=".85"/>
+    <path d="M141 45 Q128 82 118 118" stroke-width="2" stroke-opacity=".45"/>
+    <path d="M137 173.5 A22 22 0 0 1 150.5 160.3" stroke-width="3" stroke-opacity=".45"/>
+    <path d="M61.3 173.5 A22 22 0 0 1 74.5 160.3" stroke-width="3" stroke-opacity=".45"/>
+  </g>
+
+  <circle cx="120" cy="126" r="8" fill="url(#scPin)"/>
+  <circle cx="120" cy="126" r="8" fill="none" stroke="#6d7c92" stroke-width="1.4" opacity=".7"/>
+  <circle cx="117" cy="123" r="2.2" fill="#ffffff" opacity=".9"/>
+
+  <path d="M188 60 Q189 68 197 69 Q189 70 188 78 Q187 70 179 69 Q187 68 188 60 Z" fill="#ffffff" opacity=".85"/>
+  <path d="M48 156 Q49 162 55 163 Q49 164 48 170 Q47 164 41 163 Q47 162 48 156 Z" fill="#ffffff" opacity=".55"/>
+</svg>

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="کاغذ">
+  <defs>
+    <radialGradient id="ppBg" cx="50%" cy="24%" r="84%">
+      <stop offset="0" stop-color="#fffdf8"/>
+      <stop offset=".5" stop-color="#fdf3e1"/>
+      <stop offset="1" stop-color="#dbc39a"/>
+    </radialGradient>
+    <linearGradient id="ppBody" x1="8%" y1="0%" x2="92%" y2="100%">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset=".5" stop-color="#fdf9f0"/>
+      <stop offset="1" stop-color="#eddcbe"/>
+    </linearGradient>
+    <linearGradient id="ppBack" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0" stop-color="#ead7b4"/>
+      <stop offset="1" stop-color="#cbb086"/>
+    </linearGradient>
+    <linearGradient id="ppFold" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0" stop-color="#f3e2c2"/>
+      <stop offset="1" stop-color="#c1a172"/>
+    </linearGradient>
+    <linearGradient id="ppGloss" x1="0%" y1="0%" x2="30%" y2="80%">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="ppShad" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#6b4f28" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#6b4f28" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="ppBlur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+    <filter id="ppDrop" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="9" stdDeviation="8" flood-color="#7a5a2e" flood-opacity=".33"/>
+    </filter>
+    <clipPath id="ppClip">
+      <path d="M64 62 C92 52 150 48 178 56 L180 146 L150 176 C120 182 88 178 62 170 C56 132 58 96 64 62 Z"/>
+    </clipPath>
+  </defs>
+
+  <circle cx="120" cy="120" r="114" fill="url(#ppBg)"/>
+  <circle cx="120" cy="120" r="106" fill="none" stroke="#ffffff" stroke-opacity=".6" stroke-width="2"/>
+  <ellipse cx="120" cy="196" rx="60" ry="12" fill="url(#ppShad)"/>
+
+  <g transform="rotate(-3 120 120) translate(-8 8)">
+    <path d="M64 62 C92 52 150 48 178 56 L180 146 L150 176 C120 182 88 178 62 170 C56 132 58 96 64 62 Z"
+          fill="url(#ppBack)" filter="url(#ppDrop)"/>
+  </g>
+
+  <g filter="url(#ppDrop)">
+    <path d="M64 62 C92 52 150 48 178 56 L180 146 L150 176 C120 182 88 178 62 170 C56 132 58 96 64 62 Z"
+          fill="url(#ppBody)"/>
+  </g>
+
+  <g clip-path="url(#ppClip)">
+    <ellipse cx="90" cy="78" rx="46" ry="30" fill="url(#ppGloss)" transform="rotate(-18 90 78)"/>
+  </g>
+
+  <g fill="none" stroke="#c9b291" stroke-linecap="round" opacity=".7">
+    <path d="M80 94 L134 91" stroke-width="6"/>
+    <path d="M80 114 L164 109" stroke-width="4.5" opacity=".8"/>
+    <path d="M80 134 L164 129" stroke-width="4.5" opacity=".8"/>
+    <path d="M80 154 L140 151" stroke-width="4.5" opacity=".8"/>
+  </g>
+
+  <path d="M180 146 L150 176 L150 146 Z" fill="#a98a5c" opacity=".4" filter="url(#ppBlur)" transform="translate(-4 4)"/>
+  <path d="M180 146 L150 176 L150 146 Z" fill="url(#ppFold)"/>
+  <path d="M180 146 L150 176" fill="none" stroke="#b08f5e" stroke-width="2" stroke-linecap="round" opacity=".7"/>
+
+  <path d="M196 68 Q197 76 205 77 Q197 78 196 86 Q195 78 187 77 Q195 76 196 68 Z" fill="#ffffff" opacity=".85"/>
+  <path d="M44 150 Q45 156 51 157 Q45 158 44 164 Q43 158 37 157 Q43 156 44 150 Z" fill="#ffffff" opacity=".6"/>
+</svg>

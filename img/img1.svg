@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="سنگ">
+  <defs>
+    <radialGradient id="rkBg" cx="50%" cy="24%" r="84%">
+      <stop offset="0" stop-color="#fcfdff"/>
+      <stop offset=".5" stop-color="#e6edf7"/>
+      <stop offset="1" stop-color="#adbbd2"/>
+    </radialGradient>
+    <linearGradient id="rkF1" x1="10%" y1="0%" x2="90%" y2="100%">
+      <stop offset="0" stop-color="#d3dfeb"/>
+      <stop offset="1" stop-color="#a1b2c8"/>
+    </linearGradient>
+    <linearGradient id="rkF2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0" stop-color="#96a6bd"/>
+      <stop offset="1" stop-color="#6b7c95"/>
+    </linearGradient>
+    <linearGradient id="rkF3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0" stop-color="#5b6a82"/>
+      <stop offset="1" stop-color="#38455a"/>
+    </linearGradient>
+    <linearGradient id="rkF4" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0" stop-color="#4b5970"/>
+      <stop offset="1" stop-color="#7c8ca4"/>
+    </linearGradient>
+    <linearGradient id="rkGloss" x1="0%" y1="0%" x2="30%" y2="80%">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="rkShad" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#2b3646" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#2b3646" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="rkDrop" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="10" stdDeviation="9" flood-color="#1a2331" flood-opacity=".4"/>
+    </filter>
+    <clipPath id="rkClip">
+      <path d="M64 104 L94 64 L144 60 L176 96 L170 146 L128 178 L78 166 Z"/>
+    </clipPath>
+  </defs>
+
+  <circle cx="120" cy="120" r="114" fill="url(#rkBg)"/>
+  <circle cx="120" cy="120" r="106" fill="none" stroke="#ffffff" stroke-opacity=".5" stroke-width="2"/>
+  <ellipse cx="120" cy="192" rx="58" ry="12" fill="url(#rkShad)"/>
+
+  <g filter="url(#rkDrop)">
+    <path d="M64 104 L94 64 L144 60 L176 96 L170 146 L128 178 L78 166 Z" fill="#4a5870"/>
+  </g>
+
+  <path d="M64 104 L94 64 L144 60 L112 112 Z" fill="url(#rkF1)"/>
+  <path d="M144 60 L176 96 L146 134 L112 112 Z" fill="url(#rkF2)"/>
+  <path d="M176 96 L170 146 L128 178 L146 134 Z" fill="url(#rkF3)"/>
+  <path d="M112 112 L146 134 L128 178 L78 166 L64 104 Z" fill="url(#rkF4)"/>
+
+  <g clip-path="url(#rkClip)">
+    <ellipse cx="92" cy="76" rx="44" ry="27" fill="url(#rkGloss)" transform="rotate(-24 92 76)"/>
+    <path d="M64 104 L94 64 L144 60" fill="none" stroke="#ffffff" stroke-opacity=".75" stroke-width="3" stroke-linecap="round"/>
+    <path d="M64 104 L112 112 L146 134 L128 178" fill="none" stroke="#ffffff" stroke-opacity=".2" stroke-width="2.4" stroke-linecap="round"/>
+    <g fill="#ffffff" opacity=".85">
+      <circle cx="76" cy="118" r="2.6"/>
+      <circle cx="150" cy="82" r="2"/>
+      <circle cx="132" cy="160" r="1.8"/>
+      <circle cx="104" cy="140" r="1.5"/>
+    </g>
+    <g fill="#26303d" opacity=".3">
+      <circle cx="162" cy="126" r="3"/>
+      <circle cx="92" cy="152" r="2.2"/>
+    </g>
+  </g>
+
+  <path d="M186 62 Q187 70 195 71 Q187 72 186 80 Q185 72 177 71 Q185 70 186 62 Z" fill="#ffffff" opacity=".8"/>
+  <path d="M46 158 Q47 164 53 165 Q47 166 46 172 Q45 166 39 165 Q45 164 46 158 Z" fill="#ffffff" opacity=".55"/>
+</svg>
